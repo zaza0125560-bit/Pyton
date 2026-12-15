@@ -21,6 +21,6 @@ print (total2)
 income = input("รายรับ : ") # 
 print (print)
 print (type(income))
-i = income + 7
-print ("ยอดคงเหลือ : "i, "บาท")
+i = income / 7
+print ("ยอดคงเหลือ :",i, "บาท")
 print (f"ยอดคงเหลือ : {i:,.2f} บาท")
