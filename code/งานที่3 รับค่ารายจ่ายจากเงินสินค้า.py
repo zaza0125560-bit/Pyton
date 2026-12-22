@@ -19,6 +19,6 @@ totalExpense = expense1 + expense2
 balance = totalincome - totalExpense
 
 # เเสดงผลทศนิยม 2 ตำเเหน่ง
-print(f"รายรับรวม : {totallncome:,.2f} บาท")
+print(f"รายรับรวม : {totalIncome:,.2f} บาท")
 print(f"รายจ่ายรวม :{totalExpense:,.2f} บาท")
 print(f"ยอดคงเหลือ : {balance:,.2f} บาท")
